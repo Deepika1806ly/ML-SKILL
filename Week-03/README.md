@@ -111,33 +111,5 @@ ML-Skill/
     └── README.md
 ```
 
-##  How to Run the Project
-
-1. Clone the repository:
-
-```bash
-git clone <your-github-repository-url>
-```
-
-2. Navigate to the project folder:
-
-```bash
-cd ML-Skill/Week-3-Customer-Segmentation
-```
-
-3. Install the required libraries:
-
-```bash
-pip install pandas numpy matplotlib seaborn scikit-learn jupyter
-```
-
-4. Open Jupyter Notebook:
-
-```bash
-jupyter notebook
-```
-
-5. Open `Week3_Customer_Segmentation.ipynb`.
-
-6. Run all cells to execute the customer segmentation analysis.
+m
 
